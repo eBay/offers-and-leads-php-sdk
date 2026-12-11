@@ -1,5 +1,11 @@
 # ChangeLog
 
+## 0.3.1 (12/11/2026)
+
+### Security
+
+- Upgraded `guzzlehttp/guzzle` to `^7.16.5` to fix [CVE-2026-145603](https://www.cve.org/CVERecord?id=CVE-2026-145603), where Guzzle's cURL handlers could silently skip a malformed proxy URL and send requests directly.
+
 ## 0.3.0 (11/26/2026)
 
 ### Security
