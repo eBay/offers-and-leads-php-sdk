@@ -26,7 +26,7 @@ readonly class IndividualIdentityProfile
         public ?string $lastName = null,
         public ?string $middleName = null,
         public ?Phone $primaryPhone = null,
-        public ?ProfileAddress $profileAddress = null,
+        public ProfileAddress|Address|null $profileAddress = null,
     ) {}
 
     /** @param array<string, mixed> $data */

@@ -30,15 +30,18 @@ readonly class ProfileAddress
     ) {}
 
     /** @param array<string, mixed> $data */
-    public static function fromArray(array $data): self
+    public static function fromArray(array $data): self|Address
     {
-        return new self(
-            addressLine1: $data['addressLine1'] ?? null,
-            addressLine2: $data['addressLine2'] ?? null,
-            city: $data['city'] ?? null,
-            countryCode: $data['countryCode'] ?? null,
-            postalCode: $data['postalCode'] ?? null,
-            stateOrProvince: $data['stateOrProvince'] ?? null,
-        );
+        return match ($data['__typename'] ?? null) {
+            'Address' => Address::fromArray($data),
+            default => new self(
+                addressLine1: $data['addressLine1'] ?? null,
+                addressLine2: $data['addressLine2'] ?? null,
+                city: $data['city'] ?? null,
+                countryCode: $data['countryCode'] ?? null,
+                postalCode: $data['postalCode'] ?? null,
+                stateOrProvince: $data['stateOrProvince'] ?? null,
+            ),
+        };
     }
 }

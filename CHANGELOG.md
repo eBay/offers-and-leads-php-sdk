@@ -1,5 +1,15 @@
 # ChangeLog
 
+## 0.4.0 (12/15/2026)
+
+### Breaking changes
+
+- GraphQL input classes' `fromArray()` no longer unwraps data nested under an `input` key. Pass the input object's fields directly.
+
+### Fixed
+
+- GraphQL fields typed as an interface now decode as the concrete class named by `__typename`, for example `OfferBusinessRuleViolation` as `OfferItemEnded` or `OfferPriceNotWhole`. This covers `OfferBusinessRuleViolation` and `ProfileAddress`. Data without `__typename`, or with a type the SDK does not know, still decodes as the base class.
+
 ## 0.3.1 (12/11/2026)
 
 ### Security

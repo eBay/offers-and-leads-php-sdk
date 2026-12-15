@@ -1,6 +1,6 @@
 {
     "name": "ebay/offers-and-leads-php-sdk",
-    "version": "0.3.1",
+    "version": "0.4.0",
     "description": "OffersAndLeads PHP SDK",
     "type": "library",
     "require": {
