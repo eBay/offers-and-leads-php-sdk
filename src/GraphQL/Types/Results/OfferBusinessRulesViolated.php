@@ -23,7 +23,7 @@ readonly class OfferBusinessRulesViolated
     public function __construct(
         public ?string $errorCode = null,
         public ?string $errorMessage = null,
-        /** @var OfferBusinessRuleViolation[] */
+        /** @var (OfferBusinessRuleViolation|BuyerOfferLimitReached|CounterOfferLessThanAutoDeclinePrice|CounterOfferNotEnabled|InvalidOfferMessage|ItemNotEligibleForOffer|OfferBuyerBlockedBySeller|OfferBuyerLowFeedbackBlock|OfferBuyerNotPreApproved|OfferBuyerUPIStrike|OfferBuyerWonItemCountLimitExceeded|OfferBuyingOwnItem|OfferContentModerationBlock|OfferGuestUserAccountNotAllowed|OfferItemAlreadyPurchased|OfferItemEnded|OfferItemPending|OfferItemRevisionLimitExceeded|OfferLowerThanMinimumListingPrice|OfferMessagingNotAllowed|OfferMultiSKUNotAllowed|OfferNoLongerAvailable|OfferNotAllowedOnUserAccountHoldByResolution|OfferNotAllowedOnUserAccountOnHold|OfferNotAvailableForAccept|OfferPolicyViolationError|OfferPriceGreaterThanBinPrice|OfferPriceMaxLimitExceeded|OfferPriceNotWhole|OfferPriceThresholdNotMet|OfferQuantityNotAvailable|OfferShipToLocationExclusion|OfferUPIPurchaseOrderBlock|OfferUserAccountNotActive|OfferUserNotValid|OfferUserSuspended|PendingOffer)[] */
         public array $violations = [],
     ) {}
 
