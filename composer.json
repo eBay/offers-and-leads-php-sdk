@@ -29,8 +29,7 @@
         }
     },
     "scripts": {
-        "analyse": "phpstan analyse",
-        "test": "phpunit"
+        "analyse": "phpstan analyse"
     },
     "config": {
         "allow-plugins": {
